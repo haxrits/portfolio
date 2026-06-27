@@ -1,0 +1,105 @@
+/**
+ * PROJECT ORION — STRICT GLOBAL TYPES & CONTRACTS MATRIX
+ * 100% Type Safety Engine — Zero 'any' policy enforced globally.
+ */
+
+// Theme & Interface Types
+export type ThemeMode = 'dark' | 'light';
+
+export interface ThemeContextValue {
+  theme: ThemeMode;
+  setTheme: (theme: ThemeMode) => void;
+  toggleTheme: () => void;
+}
+
+// Global Layout & Component Prop Base
+export interface BaseComponentProps {
+  className?: string;
+  children?: React.ReactNode;
+}
+
+// Site Metadata & SEO Configuration Contracts
+export interface AuthorMetadata {
+  name: string;
+  role: string;
+  bio: string;
+  email: string;
+  location: string;
+  timezone: string;
+  availability: string;
+  social: {
+    github: string;
+    linkedin: string;
+    twitter: string;
+  };
+}
+
+export interface SiteConfig {
+  title: string;
+  description: string;
+  url: string;
+  ogImage: string;
+  author: AuthorMetadata;
+}
+
+// Domain Model Specifications (Used in content schemas & APIs)
+export type ProjectCategory = 'Full-Stack' | 'Systems' | 'AI/ML' | 'Open Source';
+
+export interface ProjectMetric {
+  label: string;
+  value: string;
+}
+
+export interface ProjectItem {
+  id: string;
+  slug: string;
+  title: string;
+  category: ProjectCategory;
+  featured: boolean;
+  summary: string;
+  architectureRole: string;
+  demoUrl?: string;
+  repoUrl: string;
+  techStack: readonly string[];
+  metrics: readonly ProjectMetric[];
+  publishedAt: string;
+}
+
+export interface ExperienceItem {
+  id: string;
+  company: string;
+  role: string;
+  period: string;
+  startDate: string;
+  endDate?: string;
+  location: string;
+  description: readonly string[];
+  impactMetrics: readonly string[];
+  techStack: readonly string[];
+}
+
+export type SkillDomain = 'Languages' | 'Frameworks & Libraries' | 'Infrastructure & Systems' | 'Developer Tooling';
+
+export interface SkillItem {
+  name: string;
+  domain: SkillDomain;
+  context: string; // e.g. "3+ Years", "Production Deployed"
+  iconName?: string;
+}
+
+// Global UI State (Zustand Store Matrix)
+export interface GlobalUIState {
+  isCmdKOpen: boolean;
+  isSearchOpen: boolean;
+  isAIAssistantOpen: boolean;
+  activeProjectFilter: ProjectCategory | 'All';
+  setCmdKOpen: (open: boolean) => void;
+  setSearchOpen: (open: boolean) => void;
+  setAIAssistantOpen: (open: boolean) => void;
+  setActiveProjectFilter: (filter: ProjectCategory | 'All') => void;
+}
+
+// Utility Helper Types
+export type Nullable<T> = T | null;
+export type Optional<T> = T | undefined;
+export type AsyncResult<T> = Promise<{ data: Nullable<T>; error: Nullable<Error> }>;
