@@ -65,10 +65,20 @@ export interface ProjectItem {
   publishedAt: string;
 }
 
+export type ExperienceCategory =
+  | 'Professional Experience'
+  | 'Internship'
+  | 'Leadership'
+  | 'Research'
+  | 'Volunteer Work'
+  | 'Community Contributions';
+
 export interface ExperienceItem {
   id: string;
   company: string;
+  companyUrl?: string;
   role: string;
+  category: ExperienceCategory;
   period: string;
   startDate: string;
   endDate?: string;
@@ -78,13 +88,13 @@ export interface ExperienceItem {
   techStack: readonly string[];
 }
 
-export type SkillDomain = 'Languages' | 'Frameworks & Libraries' | 'Infrastructure & Systems' | 'Developer Tooling';
+export type SkillGroupCategory = 'Core Technologies' | 'Engineering Practices' | 'Currently Learning';
 
 export interface SkillItem {
   name: string;
-  domain: SkillDomain;
-  context: string; // e.g. "3+ Years", "Production Deployed"
-  iconName?: string;
+  category: SkillGroupCategory;
+  context: string; // e.g. "3+ Years Production", "CI/CD Pipeline Enforced", "Roadmap Active"
+  description?: string;
 }
 
 // Global UI State (Zustand Store Matrix)

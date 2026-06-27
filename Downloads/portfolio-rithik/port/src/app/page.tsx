@@ -1,15 +1,19 @@
 import React from 'react';
 import { GlobalLayoutWrapper } from '@/components/layout/GlobalLayoutWrapper';
+import { Hero } from '@/components/sections/Hero';
+import { About } from '@/components/sections/About';
+import { Projects } from '@/components/sections/Projects';
+import { Experience } from '@/components/sections/Experience';
+import { Skills } from '@/components/sections/Skills';
 
 export default function HomePage(): React.JSX.Element {
   return (
     <GlobalLayoutWrapper>
-      {/* Structural layout container initialization - Milestone 1 Foundation */}
-      <div className="py-24 text-center">
-        <span className="font-mono text-xs uppercase tracking-widest text-[var(--text-tertiary)]">
-          SYSTEM_INITIALIZED // PROJECT_ORION_CORE_V1.0
-        </span>
-      </div>
+      <Hero />
+      <About />
+      <Projects />
+      <Experience />
+      <Skills />
     </GlobalLayoutWrapper>
   );
 }
