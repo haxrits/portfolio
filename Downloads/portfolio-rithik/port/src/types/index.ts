@@ -97,6 +97,45 @@ export interface SkillItem {
   description?: string;
 }
 
+export interface EducationItem {
+  id: string;
+  institution: string;
+  degree: string;
+  period: string;
+  gpa?: string;
+  coursework: readonly string[];
+  honors: readonly string[];
+}
+
+export interface CertificateItem {
+  id: string;
+  title: string;
+  issuer: string;
+  issueDate: string;
+  credentialId?: string;
+  verifyUrl?: string;
+  status: 'Verified Active' | 'In Progress / Roadmap';
+}
+
+export interface HackathonItem {
+  id: string;
+  title: string;
+  organizer: string;
+  award: string;
+  date: string;
+  projectTitle: string;
+  summary: string;
+  repoUrl?: string;
+}
+
+export interface AchievementItem {
+  id: string;
+  title: string;
+  organization: string;
+  date: string;
+  description: string;
+}
+
 // Global UI State (Zustand Store Matrix)
 export interface GlobalUIState {
   isCmdKOpen: boolean;

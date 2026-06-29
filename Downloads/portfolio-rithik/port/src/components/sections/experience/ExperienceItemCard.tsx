@@ -5,7 +5,7 @@ import { motion } from 'framer-motion';
 import type { ExperienceItem } from '@/types';
 import { Card } from '@/components/ui/Card';
 import { Badge } from '@/components/ui/Badge';
-import { Heading3, Paragraph, Small, CodeText } from '@/components/ui/Typography';
+import { Heading3, Small, CodeText } from '@/components/ui/Typography';
 import { Link } from '@/components/ui/Link';
 import { Flex } from '@/components/layout/Flex';
 import { FADE_UP_VARIANT } from '@/lib/motion';

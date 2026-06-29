@@ -6,7 +6,7 @@ import type { ProjectItem } from '@/types';
 import { Container } from '@/components/layout/Container';
 import { Grid } from '@/components/layout/Grid';
 import { Flex } from '@/components/layout/Flex';
-import { Display, Heading1, Heading2, Heading3, Lead, Paragraph, Small, CodeText } from '@/components/ui/Typography';
+import { Display, Heading2, Heading3, Lead, Paragraph, Small, CodeText } from '@/components/ui/Typography';
 import { Card, CardHeader, CardTitle, CardContent } from '@/components/ui/Card';
 import { Badge } from '@/components/ui/Badge';
 import { Button } from '@/components/ui/Button';
@@ -72,17 +72,17 @@ export function CaseStudyTemplate({ data }: CaseStudyTemplateProps): React.JSX.E
           <motion.div variants={shouldReduceMotion ? undefined : FADE_UP_VARIANT}>
             <Flex gap="md" wrap>
               {data.demoUrl && (
-                <Button variant="primary" size="md" isMagnetic asChild>
-                  <a href={data.demoUrl} target="_blank" rel="noopener noreferrer">
+                <Link href={data.demoUrl} isExternal isMagnetic className="no-underline hover:no-underline">
+                  <Button variant="primary" size="md" className="font-mono">
                     LAUNCH_LIVE_DEMO ↗
-                  </a>
-                </Button>
+                  </Button>
+                </Link>
               )}
-              <Button variant="outline" size="md" isMagnetic asChild>
-                <a href={data.repoUrl} target="_blank" rel="noopener noreferrer">
+              <Link href={data.repoUrl} isExternal isMagnetic className="no-underline hover:no-underline">
+                <Button variant="outline" size="md" className="font-mono">
                   INSPECT_SOURCE_CODE ↗
-                </a>
-              </Button>
+                </Button>
+              </Link>
             </Flex>
           </motion.div>
 

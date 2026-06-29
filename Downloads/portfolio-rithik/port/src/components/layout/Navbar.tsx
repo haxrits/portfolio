@@ -59,7 +59,7 @@ export function Navbar(): React.JSX.Element {
             ORION
           </a>
           <span className="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-mono bg-[var(--bg-surface-l2)] text-[var(--text-tertiary)] border border-[var(--border-subtle)]">
-            <span className="h-1.5 w-1.5 rounded-full bg-emerald-500 animate-pulse" />
+            <span className="h-1.5 w-1.5 rounded-full bg-[var(--text-primary)] animate-pulse" />
             {SITE_CONFIG.author.availability}
           </span>
         </div>

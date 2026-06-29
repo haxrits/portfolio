@@ -10,12 +10,12 @@ import { SectionWrapper } from '@/components/layout/SectionWrapper';
 import { Container } from '@/components/layout/Container';
 import { Grid } from '@/components/layout/Grid';
 import { Flex } from '@/components/layout/Flex';
-import { Display, Lead, Paragraph, Small, CodeText } from '@/components/ui/Typography';
+import { Display, Lead, Small, CodeText } from '@/components/ui/Typography';
 import { Button } from '@/components/ui/Button';
 import { Badge } from '@/components/ui/Badge';
 import { Card, CardHeader, CardTitle, CardContent } from '@/components/ui/Card';
 import { Link } from '@/components/ui/Link';
-import { IconWrapper } from '@/components/ui/IconWrapper';
+
 import { FADE_UP_VARIANT, STAGGER_CONTAINER_VARIANT, MOTION_TOKENS } from '@/lib/motion';
 
 const ROLES = [
